@@ -1,0 +1,17 @@
+.env
+.env.*
+*.log
+*.bak
+*.dump
+*.zip
+*.key
+*.pem
+*.p12
+*.sql
+!app/schema.sql
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+uploads/
+vendor/
